@@ -1,0 +1,208 @@
+org_code,total_attend_all_months,avg_monthly_attend,total_breaches_all_months,months_reported,region,org_name,avg_pct_within_4hrs
+8J094,42575.0,1773.9583333333333,0.0,24,NHS England Midlands ,Badger Ltd,100.0
+A5D4Q,26172.0,3738.8571428571427,6467.0,7,NHS England Midlands ,Nems Utc,75.24415426808226
+AAH,13802.0,575.0833333333334,2.0,24,NHS England South West ,Tetbury Hospital Trust Ltd,99.986678986483
+ACH01,121273.0,5053.041666666667,0.0,24,NHS England South East ,Whitstable Medical Practice,100.0
+AD913,88946.0,3706.0833333333335,749.0,24,NHS England London,Beckenham Beacon Ucc,99.1578654189072
+AJN,8579.0,357.4583333333333,0.0,24,NHS England North East And Yorkshire ,Workington Health Limited,100.0
+AQM01,32511.0,2955.5454545454545,0.0,11,NHS England South East ,Faversham Medical Practice Miu,100.0
+AQN04,71904.0,2996.0,515.0,24,NHS England South East ,Phl Lymington Utc,99.32947681677427
+ARN03,58771.0,2448.7916666666665,144.0,24,NHS England North East And Yorkshire ,Local Care Direct,99.75669440802625
+AXG,26664.0,2424.0,457.0,11,NHS England South West ,Wiltshire Health & Care,98.33606340566581
+C82009,6841.0,297.4347826086956,0.0,23,NHS England Midlands ,Market Harborough Med.Ctr,100.0
+C82038,8061.0,335.875,0.0,24,NHS England Midlands ,Latham House Medical Practice,100.0
+C83023,12530.0,522.0833333333334,0.0,24,NHS England Midlands ,Sleaford Medical Group,100.0
+DJV01,22831.0,2536.777777777778,0.0,9,NHS England South East ,Herne Bay Health Care Ltd,100.0
+DT301,51966.0,2165.25,2064.0,24,NHS England East Of England ,Herts Urgent Care (Ascots Lane),96.07203703194081
+G0Q0L,67188.0,2799.5,457.0,24,NHS England London,Barking Hospital Utc,99.32285469159012
+G3P9C,11354.0,1032.1818181818182,28.0,11,NHS England South West ,Trowbridge Minor Injuries Unit,99.75488716611063
+K6K0R,66240.0,2760.0,350.0,24,NHS England London,Harold Wood Polyclinic Utc,99.48101659915864
+L83087,2007.0,83.625,0.0,24,NHS England South West ,Okehampton Medical Centre,100.0
+NDJ,55502.0,2312.5833333333335,80.0,24,NHS England South East ,First Community Health And Care Cic,99.85378395493593
+NL7,82786.0,3599.391304347826,0.0,23,NHS England Midlands ,Assura Vertis Urgent Care Centres (Birmingham),100.0
+NLX,209556.0,8731.5,9773.0,24,NHS England South West ,Sirona Care & Health,95.36642775902097
+NNF09,88073.0,3669.7083333333335,10729.0,24,NHS England North East And Yorkshire ,Bransholme Health Centre,87.93098343193166
+NNF16,31712.0,1510.095238095238,933.0,21,NHS England North East And Yorkshire ,Bridlington Hospital,97.09993166691517
+NNF94,67054.0,2793.9166666666665,5204.0,24,NHS England North East And Yorkshire ,East Riding Community Hospital,92.34180625383486
+NNFA7,38827.0,1617.7916666666667,409.0,24,NHS England North East And Yorkshire ,Goole & District Hospital,98.9353835205326
+NNJ,47213.0,1967.2083333333333,53.0,24,NHS England Midlands ,Dhu Health Care C.I.C,99.88976101797084
+NNJ07,166419.0,6934.125,1206.0,24,NHS England Midlands ,Loughborough Urgent Care Centre,99.33275374743471
+NNJ0H,64297.0,2679.0416666666665,36.0,24,NHS England Midlands ,Llr Ea - The Merlyn Vaz Health & Social Care Centre,99.94858782444527
+NNJ10,493.0,493.0,1.0,1,NHS England Midlands ,Enderby Leisure Centre,99.79716024340772
+NNJ11,299.0,299.0,0.0,1,NHS England Midlands ,Lutterworth Hospital,100.0
+NNJ12,12496.0,520.6666666666666,1.0,24,NHS England Midlands ,Market Harborough,99.99207858048162
+NNJ13,10710.0,446.25,9.0,24,NHS England Midlands ,Melton Mowbray,99.92323499008377
+NNJ14,71978.0,2999.0833333333335,88.0,24,NHS England Midlands ,Oadby,99.88025017480199
+NNJ15,11091.0,462.125,3.0,24,NHS England Midlands ,Oakham,99.97630035553466
+NQT1I,18094.0,1644.909090909091,217.0,11,NHS England South West ,Chippenham Community Hospital,98.80816383624439
+NQT51,19853.0,1102.9444444444443,0.0,18,NHS England South East ,Station Plaza Health Centre,100.0
+NQT5F,41168.0,1715.3333333333333,274.0,24,NHS England North West ,Skelmersdale Walk In Centre,99.33123872636047
+NQT5H,25230.0,1051.25,141.0,24,NHS England South West ,Paulton Memorial Hospital,99.43598080724085
+NQTE4,74487.0,3103.625,0.0,24,NHS England Midlands ,Summerfield Urgent Care Centre,100.0
+NR3,98432.0,5468.444444444444,6645.0,18,NHS England Midlands ,Nottingham Citycare Partnership,93.33957067811012
+NTP11,126042.0,5251.75,4278.0,24,NHS England South East ,Practice Plus Group Hospital - Southampton,96.63544855840217
+NTPAD,132851.0,5535.458333333333,4701.0,24,NHS England South East ,Practice Plus Group Surgical Centre - St Marys Portsmouth,96.41817373967314
+NTV0B,56175.0,2340.625,1763.0,24,NHS England South East ,Ashford Walk-In-Centre,96.84795057805961
+NTV0W,60973.0,2540.5416666666665,1496.0,24,NHS England South East ,Woking Walk In Centre,97.54490621982622
+NV693,24563.0,1023.4583333333334,14.0,24,NHS England North West ,Rossendale Miu & Ooh,99.94019924979416
+NVE43,6028.0,1004.6666666666666,0.0,6,NHS England South East ,Hastings GP Led Health Centre,100.0
+R0A,1062253.0,44260.541666666664,310339.0,24,NHS England North West ,Manchester University NHS Foundation Trust,70.77338232694682
+R0B,490107.0,20421.125,141444.0,24,NHS England North East And Yorkshire ,South Tyneside And Sunderland NHS Foundation Trust,71.10277516457715
+R0D,447151.0,18631.291666666668,134787.0,24,NHS England South West ,University Hospitals Dorset NHS Foundation Trust,69.81459938723121
+R1D,75969.0,3165.375,339.0,24,NHS England Midlands ,Shropshire Community Health NHS Trust,99.56790739614236
+R1F,147236.0,6134.833333333333,42067.0,24,NHS England South East ,Isle Of Wight NHS Trust,71.39127528866531
+R1H,1050025.0,43751.041666666664,311101.0,24,NHS England London,Barts Health NHS Trust,70.35704162776535
+R1K,687141.0,28630.875,169507.0,24,NHS England London,London North West University Healthcare NHS Trust,75.34299611560512
+RA2,217736.0,9072.333333333334,53186.0,24,NHS England South East ,Royal Surrey County Hospital NHS Foundation Trust,75.66833401008081
+RA7,429257.0,17885.708333333332,138657.0,24,NHS England South West ,University Hospitals Bristol And Weston NHS Foundation Trust,67.7224964389191
+RA9,247405.0,10308.541666666666,75906.0,24,NHS England South West ,Torbay And South Devon NHS Foundation Trust,69.22575947352603
+RAE,324085.0,13503.541666666666,55516.0,24,NHS England North East And Yorkshire ,Bradford Teaching Hospitals NHS Foundation Trust,82.87542913907315
+RAJ,838234.0,34926.416666666664,244313.0,24,NHS England East Of England ,Mid And South Essex NHS Foundation Trust,70.7988698711043
+RAL,870083.0,36253.458333333336,208662.0,24,NHS England London,Royal Free London NHS Foundation Trust,75.74894430401814
+RAN,0.0,0.0,0.0,24,NHS England London,Royal National Orthopaedic Hospital NHS Trust,
+RAP,143536.0,15948.444444444445,48752.0,9,NHS England London,North Middlesex University Hospital NHS Trust,66.13377778064246
+RAS,299405.0,12475.208333333334,73770.0,24,NHS England London,The Hillingdon Hospitals NHS Foundation Trust,75.42052111713114
+RAT,26087.0,1739.1333333333334,853.0,15,NHS England London,North East London NHS Foundation Trust,96.7872141758096
+RAX,365121.0,15213.375,91318.0,24,NHS England London,Kingston Hospital NHS Foundation Trust,74.98894597063763
+RBD,213454.0,8893.916666666666,42313.0,24,NHS England South West ,Dorset County Hospital NHS Foundation Trust,80.01506669511575
+RBK,327408.0,13642.0,78222.0,24,NHS England Midlands ,Walsall Healthcare NHS Trust,76.12933385695035
+RBL,258457.0,10769.041666666666,102402.0,24,NHS England North West ,Wirral University Teaching Hospital NHS Foundation Trust,60.41906523903051
+RBN,591091.0,24628.791666666668,160123.0,24,NHS England North West ,Mersey And West Lancashire Teaching Hospitals NHS Trust,72.9358918879355
+RBQ,0.0,0.0,0.0,24,NHS England North West ,Liverpool Heart And Chest Hospital NHS Foundation Trust,
+RBS,138461.0,5769.208333333333,22228.0,24,NHS England North West ,Alder Hey Children's NHS Foundation Trust,84.19637160276157
+RBT,240771.0,10032.125,97296.0,24,NHS England North West ,Mid Cheshire Hospitals NHS Foundation Trust,59.58343841934448
+RBV,0.0,0.0,0.0,24,NHS England North West ,The Christie NHS Foundation Trust,
+RC9,615813.0,25658.875,155301.0,24,NHS England East Of England ,Bedfordshire Hospitals NHS Foundation Trust,74.77257877626697
+RCB,440253.0,18343.875,148334.0,24,NHS England North East And Yorkshire ,York And Scarborough Teaching Hospitals NHS Foundation Trust,66.17721623569388
+RCD,155976.0,6499.0,38725.0,24,NHS England North East And Yorkshire ,Harrogate And District NHS Foundation Trust,75.13993498482041
+RCF,159417.0,6642.375,55852.0,24,NHS England North East And Yorkshire ,Airedale NHS Foundation Trust,64.87438033881239
+RCU,123545.0,5147.708333333333,9795.0,24,NHS England North East And Yorkshire ,Sheffield Children's NHS Foundation Trust,92.25131219656362
+RCX,190200.0,7925.0,67074.0,24,NHS England East Of England ,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",64.71371255049652
+RD1,208600.0,8691.666666666666,85510.0,24,NHS England South West ,Royal United Hospitals Bath NHS Foundation Trust,59.02440466013801
+RD8,340730.0,14197.083333333334,89079.0,24,NHS England East Of England ,Milton Keynes University Hospital NHS Foundation Trust,73.86823314793683
+RDE,643826.0,26826.083333333332,160070.0,24,NHS England East Of England ,East Suffolk And North Essex NHS Foundation Trust,75.10756391721
+RDR,281574.0,11732.25,3510.0,24,NHS England South East ,Sussex Community NHS Foundation Trust,98.76136752246263
+RDU,843613.0,35150.541666666664,232337.0,24,NHS England South East ,Frimley Health NHS Foundation Trust,72.43743561989072
+RDY,0.0,0.0,0.0,24,NHS England South West ,Dorset Healthcare University NHS Foundation Trust,
+REF,447246.0,18635.25,100001.0,24,NHS England South West ,Royal Cornwall Hospitals NHS Trust,77.60585815692825
+REM,618760.0,25781.666666666668,193898.0,24,NHS England North West ,Liverpool University Hospitals NHS Foundation Trust,68.68872523118911
+REP,35991.0,1499.625,4028.0,24,NHS England North West ,Liverpool Women's NHS Foundation Trust,88.83353044533078
+RET,0.0,0.0,0.0,23,NHS England North West ,The Walton Centre NHS Foundation Trust,
+RF4,709545.0,29564.375,156446.0,24,NHS England London,"Barking, Havering And Redbridge University Hospitals NHS Trust",77.9691778378861
+RFF,217840.0,9076.666666666666,66536.0,24,NHS England North East And Yorkshire ,Barnsley Hospital NHS Foundation Trust,69.35738597030839
+RFR,215938.0,8997.416666666666,71937.0,24,NHS England North East And Yorkshire ,The Rotherham NHS Foundation Trust,66.67484937154937
+RFS,294090.0,12253.75,91761.0,24,NHS England Midlands ,Chesterfield Royal Hospital NHS Foundation Trust,68.45955035639719
+RGN,478398.0,19933.25,147845.0,24,NHS England East Of England ,North West Anglia NHS Foundation Trust,69.07189774798344
+RGP,210267.0,8761.125,69020.0,24,NHS England East Of England ,James Paget University Hospitals NHS Foundation Trust,67.16532320887485
+RGR,205178.0,8549.083333333334,59627.0,24,NHS England East Of England ,West Suffolk NHS Foundation Trust,70.79231695550162
+RGT,405499.0,16895.791666666668,120210.0,24,NHS England East Of England ,Cambridge University Hospitals NHS Foundation Trust,70.34355085260869
+RH5,525786.0,21907.75,140449.0,24,NHS England South West ,Somerset NHS Foundation Trust,73.1907536694707
+RH8,434683.0,18111.791666666668,135659.0,24,NHS England South West ,Royal Devon University Healthcare NHS Foundation Trust,68.75773240225645
+RHM,313591.0,13066.291666666666,109222.0,24,NHS England South East ,University Hospital Southampton NHS Foundation Trust,65.26942891709417
+RHQ,451647.0,18818.625,123105.0,24,NHS England North East And Yorkshire ,Sheffield Teaching Hospitals NHS Foundation Trust,72.74297589027117
+RHU,400609.0,16692.041666666668,122584.0,24,NHS England South East ,Portsmouth Hospitals University National Health Service Trust,69.2095765377723
+RHW,393686.0,16403.583333333332,105069.0,24,NHS England South East ,Royal Berkshire NHS Foundation Trust,73.20804437444737
+RJ1,419110.0,17462.916666666668,99483.0,24,NHS England London,Guy's And St Thomas' NHS Foundation Trust,76.28578625801863
+RJ2,649391.0,27057.958333333332,200874.0,24,NHS England London,Lewisham And Greenwich NHS Trust,68.57077049242214
+RJ6,432578.0,18024.083333333332,108839.0,24,NHS England London,Croydon Health Services NHS Trust,74.83619314529018
+RJ7,308500.0,12854.166666666666,63888.0,24,NHS England London,St George's University Hospitals NHS Foundation Trust,79.30295909374102
+RJ8,0.0,0.0,0.0,24,NHS England South West ,Cornwall Partnership NHS Foundation Trust,
+RJC,207783.0,8657.625,58118.0,24,NHS England Midlands ,South Warwickshire University NHS Foundation Trust,71.99960457374696
+RJE,579301.0,24137.541666666668,188590.0,24,NHS England Midlands ,University Hospitals Of North Midlands NHS Trust,67.44212968541912
+RJL,394225.0,16426.041666666668,115338.0,24,NHS England North East And Yorkshire ,Northern Lincolnshire And Goole NHS Foundation Trust,70.76250397532421
+RJN,107760.0,4490.0,53749.0,24,NHS England North West ,East Cheshire NHS Trust,50.15185778970196
+RJR,178991.0,7457.958333333333,70949.0,24,NHS England North West ,Countess Of Chester Hospital NHS Foundation Trust,60.33580123176219
+RJZ,611839.0,25493.291666666668,176595.0,24,NHS England London,King's College Hospital NHS Foundation Trust,71.13202006869858
+RK5,402739.0,16780.791666666668,114940.0,24,NHS England Midlands ,Sherwood Forest Hospitals NHS Foundation Trust,71.43150893004379
+RK9,361366.0,15056.916666666666,119865.0,24,NHS England South West ,University Hospitals Plymouth NHS Trust,66.7317249241829
+RKB,476976.0,19874.0,138778.0,24,NHS England Midlands ,University Hospitals Coventry And Warwickshire NHS Trust,70.79116859021028
+RKE,217104.0,9046.0,62482.0,24,NHS England London,Whittington Health NHS Trust,71.21191855815506
+RL1,0.0,0.0,0.0,24,NHS England Midlands ,The Robert Jones And Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,
+RL4,504612.0,21025.5,99199.0,24,NHS England Midlands ,The Royal Wolverhampton NHS Trust,80.32910786685662
+RLQ,175219.0,7300.791666666667,60482.0,24,NHS England Midlands ,Wye Valley NHS Trust,65.45062223239132
+RLT,206151.0,8589.625,52907.0,24,NHS England Midlands ,George Eliot Hospital NHS Trust,74.2929909745081
+RM1,492999.0,20541.625,93847.0,24,NHS England East Of England ,Norfolk And Norwich University Hospitals NHS Foundation Trust,80.94843285355236
+RM3,833930.0,34747.083333333336,264798.0,24,NHS England North West ,Northern Care Alliance NHS Foundation Trust,68.20695923381213
+RMC,283204.0,11800.166666666666,100592.0,24,NHS England North West ,Bolton NHS Foundation Trust,64.47604776922577
+RMP,282308.0,11762.833333333334,99555.0,24,NHS England North West ,Tameside And Glossop Integrated Care NHS Foundation Trust,64.7551825276948
+RN3,268996.0,11208.166666666666,75341.0,24,NHS England South West ,Great Western Hospitals NHS Foundation Trust,72.0423927924336
+RN5,334847.0,13951.958333333334,120281.0,24,NHS England South East ,Hampshire Hospitals NHS Foundation Trust,64.0406625279676
+RN7,363224.0,15134.333333333334,82471.0,24,NHS England South East ,Dartford And Gravesham NHS Trust,77.29256650507782
+RNA,349599.0,14566.625,73461.0,24,NHS England Midlands ,The Dudley Group NHS Foundation Trust,78.96447830042425
+RNN,263024.0,10959.333333333334,96935.0,24,NHS England North East And Yorkshire ,North Cumbria Integrated Care NHS Foundation Trust,63.061499814756274
+RNQ,452687.0,18861.958333333332,91826.0,24,NHS England Midlands ,Kettering General Hospital NHS Foundation Trust,79.72517317352316
+RNS,325139.0,13547.458333333334,102815.0,24,NHS England Midlands ,Northampton General Hospital NHS Trust,68.26090879834562
+RNU,94848.0,3952.0,6581.0,24,NHS England South East ,Oxford Health NHS Foundation Trust,93.0384506306775
+RNZ,167651.0,6985.458333333333,48947.0,24,NHS England South West ,Salisbury NHS Foundation Trust,70.78568138575054
+RP5,422845.0,17618.541666666668,118343.0,24,NHS England North East And Yorkshire ,Doncaster And Bassetlaw Teaching Hospitals NHS Foundation Trust,71.982821888424
+RP6,138029.0,5751.208333333333,3317.0,24,NHS England London,Moorfields Eye Hospital NHS Foundation Trust,97.61420737604129
+RPA,405909.0,16912.875,95558.0,24,NHS England South East ,Medway NHS Foundation Trust,76.42563368843982
+RPC,33415.0,1392.2916666666667,355.0,24,NHS England South East ,Queen Victoria Hospital NHS Foundation Trust,98.96519805955255
+RQ3,119372.0,4973.833333333333,23532.0,24,NHS England Midlands ,Birmingham Women's And Children's NHS Foundation Trust,81.09295227988487
+RQM,633546.0,26397.75,136951.0,24,NHS England London,Chelsea And Westminster Hospital NHS Foundation Trust,78.38492606732665
+RQW,259323.0,10805.125,81802.0,24,NHS England East Of England ,The Princess Alexandra Hospital NHS Trust,68.28768295410346
+RQX,264525.0,11021.875,48930.0,24,NHS England London,Homerton Healthcare NHS Foundation Trust,81.5119385380347
+RR7,234405.0,9766.875,61006.0,24,NHS England North East And Yorkshire ,Gateshead Health NHS Foundation Trust,73.92231404577463
+RR8,722921.0,30121.708333333332,174993.0,24,NHS England North East And Yorkshire ,Leeds Teaching Hospitals NHS Trust,75.79434104797917
+RRF,298952.0,12456.333333333334,85953.0,24,NHS England North West ,"Wrightington, Wigan And Leigh NHS Foundation Trust",71.170689867944
+RRK,884080.0,36836.666666666664,336432.0,24,NHS England Midlands ,University Hospitals Birmingham NHS Foundation Trust,61.93296572186215
+RRV,325068.0,13544.5,90034.0,24,NHS England London,University College London Hospitals NHS Foundation Trust,72.30103954509056
+RTD,501740.0,20905.833333333332,119070.0,24,NHS England North East And Yorkshire ,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,76.20920260462655
+RTE,320355.0,13348.125,122375.0,24,NHS England South West ,Gloucestershire Hospitals NHS Foundation Trust,61.77400372435587
+RTF,545288.0,22720.333333333332,62802.0,24,NHS England North East And Yorkshire ,Northumbria Healthcare NHS Foundation Trust,88.4253704297255
+RTG,744533.0,31022.208333333332,223515.0,24,NHS England Midlands ,University Hospitals Of Derby And Burton NHS Foundation Trust,69.91538301671277
+RTH,445671.0,18569.625,109275.0,24,NHS England South East ,Oxford University Hospitals NHS Foundation Trust,75.40558835881204
+RTK,248312.0,10346.333333333334,84056.0,24,NHS England South East ,Ashford And St Peter's Hospitals NHS Foundation Trust,66.0096066475768
+RTP,252219.0,10509.125,92979.0,24,NHS England South East ,Surrey And Sussex Healthcare NHS Trust,63.186126130604066
+RTQ,187698.0,7820.75,2234.0,24,NHS England South West ,Gloucestershire Health And Care NHS Foundation Trust,98.84335481397208
+RTR,441060.0,18377.5,104450.0,24,NHS England North East And Yorkshire ,South Tees Hospitals NHS Foundation Trust,76.30433658244719
+RTX,321020.0,13375.833333333334,81926.0,24,NHS England North West ,University Hospitals Of Morecambe Bay NHS Foundation Trust,74.47507243494947
+RV9,27448.0,1143.6666666666667,152.0,24,NHS England North East And Yorkshire ,Humber Teaching NHS Foundation Trust,99.46064304533446
+RVJ,217562.0,9065.083333333334,81973.0,24,NHS England South West ,North Bristol NHS Trust,62.28132730993624
+RVR,317831.0,13242.958333333334,83181.0,24,NHS England London,Epsom And St Helier University Hospitals NHS Trust,73.83807282067345
+RVV,611745.0,25489.375,152808.0,24,NHS England South East ,East Kent Hospitals University NHS Foundation Trust,75.01781154164279
+RVW,387531.0,16147.125,59957.0,24,NHS England North East And Yorkshire ,North Tees And Hartlepool NHS Foundation Trust,84.55072473130716
+RW1,69631.0,2901.2916666666665,1247.0,24,NHS England South East ,Southern Health NHS Foundation Trust,98.22885872612271
+RW4,311775.0,12990.625,7888.0,24,NHS England North West ,Mersey Care NHS Foundation Trust,97.43561192187225
+RWA,335222.0,13967.583333333334,136638.0,24,NHS England North East And Yorkshire ,Hull University Teaching Hospitals NHS Trust,59.26072480606077
+RWD,492925.0,20538.541666666668,174156.0,24,NHS England Midlands ,United Lincolnshire Hospitals NHS Trust,64.60125654074255
+RWE,572971.0,23873.791666666668,220599.0,24,NHS England Midlands ,University Hospitals Of Leicester NHS Trust,61.49920080064135
+RWF,515969.0,21498.708333333332,95286.0,24,NHS England South East ,Maidstone And Tunbridge Wells NHS Trust,81.56054559273393
+RWG,398278.0,16594.916666666668,70100.0,24,NHS England East Of England ,West Hertfordshire Teaching Hospitals NHS Trust,82.3959135882706
+RWH,404613.0,16858.875,113398.0,24,NHS England East Of England ,East And North Hertfordshire NHS Trust,71.93471782539824
+RWJ,239899.0,9995.791666666666,80647.0,24,NHS England North West ,Stockport NHS Foundation Trust,66.22004000273839
+RWP,458921.0,19121.708333333332,164929.0,24,NHS England Midlands ,Worcestershire Acute Hospitals NHS Trust,63.99683008004223
+RWW,244590.0,10191.25,87802.0,24,NHS England North West ,Warrington And Halton Teaching Hospitals NHS Foundation Trust,64.07772598770565
+RWX,34140.0,1422.5,299.0,24,NHS England South East ,Berkshire Healthcare NHS Foundation Trust,99.12723971147652
+RWY,376751.0,15697.958333333334,88855.0,24,NHS England North East And Yorkshire ,Calderdale And Huddersfield NHS Foundation Trust,76.23725634023488
+RX1,449415.0,18725.625,191501.0,24,NHS England Midlands ,Nottingham University Hospitals NHS Trust,56.76907062583842
+RXC,348093.0,14503.875,88303.0,24,NHS England South East ,East Sussex Healthcare NHS Trust,74.59227499626097
+RXF,550928.0,22955.333333333332,162845.0,24,NHS England North East And Yorkshire ,Mid Yorkshire Teaching NHS Trust,70.40045247098162
+RXG,0.0,0.0,0.0,24,NHS England North East And Yorkshire ,South West Yorkshire Partnership NHS Foundation Trust,
+RXK,536916.0,22371.5,143544.0,24,NHS England Midlands ,Sandwell And West Birmingham Hospitals NHS Trust,73.43161977948282
+RXL,470469.0,19602.875,103388.0,24,NHS England North West ,Blackpool Teaching Hospitals NHS Foundation Trust,78.01920539532557
+RXN,375002.0,15625.083333333334,112579.0,24,NHS England North West ,Lancashire Teaching Hospitals NHS Foundation Trust,69.95601156548095
+RXP,582342.0,24264.25,127859.0,24,NHS England North East And Yorkshire ,County Durham And Darlington NHS Foundation Trust,78.0288807772297
+RXQ,352298.0,14679.083333333334,90471.0,24,NHS England South East ,Buckinghamshire Healthcare NHS Trust,74.31846804082528
+RXR,574122.0,23921.75,122563.0,24,NHS England North West ,East Lancashire Hospitals NHS Trust,78.61046249558072
+RXW,314266.0,13094.416666666666,150986.0,24,NHS England Midlands ,The Shrewsbury And Telford Hospital NHS Trust,51.9749858144393
+RY2,76868.0,3202.8333333333335,1750.0,24,NHS England North West ,Bridgewater Community Healthcare NHS Foundation Trust,97.71651833800387
+RY4,26636.0,1109.8333333333333,908.0,24,NHS England East Of England ,Hertfordshire Community NHS Trust,96.71211393034388
+RY5,201322.0,8388.416666666666,5439.0,24,NHS England Midlands ,Lincolnshire Community Health Services NHS Trust,97.31988980441372
+RY7,99906.0,4162.75,5346.0,24,NHS England North West ,Wirral Community Health And Care NHS Foundation Trust,94.5017588721456
+RY8,204085.0,8503.541666666666,4480.0,24,NHS England Midlands ,Derbyshire Community Health Services NHS Foundation Trust,97.85681958203854
+RYF,43829.0,1826.2083333333333,1543.0,24,NHS England South West ,South Western Ambulance Service NHS Foundation Trust,96.31533408829688
+RYG,0.0,0.0,0.0,24,NHS England Midlands ,Coventry And Warwickshire Partnership NHS Trust,
+RYJ,561825.0,23409.375,131610.0,24,NHS England London,Imperial College Healthcare NHS Trust,76.57276580230138
+RYR,760277.0,31678.208333333332,261188.0,24,NHS England South East ,University Hospitals Sussex NHS Foundation Trust,65.62109532539034
+RYX,295939.0,12330.791666666666,5654.0,24,NHS England London,Central London Community Healthcare NHS Trust,98.09908027422104
+RYY,220006.0,9166.916666666666,865.0,24,NHS England South East ,Kent Community Health NHS Foundation Trust,99.61317691567008
+Y00751,0.0,0.0,0.0,18,NHS England South East ,East Berks Primary Care Ooh(Wam),
+Y02147,148603.0,8255.722222222223,3282.0,18,NHS England London,Urgent Care Centre (Qms),97.8052269073229
+Y02428,68554.0,2856.4166666666665,0.0,24,NHS England East Of England ,Putnoe Walk In Centre,100.0
+Y02532,39266.0,1636.0833333333333,41.0,24,NHS England North West ,Miriam Minor Emergency,99.89802941004218
+Y02615,144369.0,6015.375,0.0,24,NHS England Midlands ,South Birmingham GP Walk In Centre,100.0
+Y02676,45735.0,1905.625,17.0,24,NHS England South East ,Brighton Station Health Centre,99.96304411335086
+Y03007,46910.0,1954.5833333333333,0.0,24,NHS England Midlands ,Erdington GP Health & Wellbeing Wic,100.0
+Y03218,22357.0,931.5416666666666,0.0,24,NHS England London,The Pinn Unregistered Wic,100.0
+Y07709,30781.0,2052.0666666666666,0.0,15,NHS England South East ,Reading Urgent Care Centre,100.0

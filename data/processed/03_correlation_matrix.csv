@@ -1,0 +1,10 @@
+,total_attendances,total_breaches_over4hrs,pct_within_4hrs_all,total_emergency_admissions,over4hrs_decision_to_admit,over12hrs_decision_to_admit,breach_rate,admission_rate,type1_breach_rate
+total_attendances,1.0,0.93,-0.588,0.835,0.814,0.619,0.588,0.497,0.147
+total_breaches_over4hrs,0.93,1.0,-0.757,0.883,0.884,0.714,0.757,0.614,0.385
+pct_within_4hrs_all,-0.588,-0.757,1.0,-0.693,-0.669,-0.573,-1.0,-0.827,-0.645
+total_emergency_admissions,0.835,0.883,-0.693,1.0,0.798,0.62,0.693,0.789,0.172
+over4hrs_decision_to_admit,0.814,0.884,-0.669,0.798,1.0,0.786,0.669,0.558,0.271
+over12hrs_decision_to_admit,0.619,0.714,-0.573,0.62,0.786,1.0,0.573,0.427,0.331
+breach_rate,0.588,0.757,-1.0,0.693,0.669,0.573,1.0,0.827,0.645
+admission_rate,0.497,0.614,-0.827,0.789,0.558,0.427,0.827,1.0,0.111
+type1_breach_rate,0.147,0.385,-0.645,0.172,0.271,0.331,0.645,0.111,1.0
