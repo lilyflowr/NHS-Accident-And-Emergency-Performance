@@ -24,14 +24,15 @@ Domain: Healthcare Analytics
 * Only 68 out of 207 trusts (33%) averaged ≥95%.
 * 1,103,382 patients waited >12 hours from decision-to-admit — a critical patient safety concern.
 ## 🛠️ Tools & Technologies
-Tool	Purpose
-Python	Data cleaning, analysis, and visualization
-Pandas / NumPy	Data manipulation and statistical analysis
-Matplotlib / Seaborn	Publication-quality visualizations
-Tableau / Power BI	Interactive dashboard (link below)
-Git / GitHub	Version control and portfolio hosting
+| Tool | Purpose |
+| :--- | :--- |
+| **Python** | Data cleaning, analysis, and visualization |
+| **Pandas / NumPy** | Data manipulation and statistical analysis |
+| **Matplotlib / Seaborn** | Publication-quality visualizations |
+| **Tableau / Power BI** | Interactive dashboard (link below) |
+| **Git / GitHub** | Version control and portfolio hosting |
 
-📈 Visualizations
+## 📈 Visualizations
 1. National Performance Trend
 Performance Trend
 
