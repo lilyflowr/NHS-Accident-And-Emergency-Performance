@@ -2,7 +2,7 @@
 
 **Only 60.1% of Major A&E patients were seen within 4 hours**, against 74.4% across all departments.
 
-**Interactive dashboard:** 
+**Interactive dashboard: [nhs-accident-and-emergency-performance.streamlit.app](https://nhs-accident-and-emergency-performance.streamlit.app/)**
 
 ![NHS A&E performance dashboard preview](nhs-ae-performance.webp)
 
